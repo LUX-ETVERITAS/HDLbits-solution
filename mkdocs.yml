@@ -1,0 +1,40 @@
+site_name: HDLBits 解答
+site_description: 我的 HDLBits 笔记和解答
+repo_url: https://github.com/yourname/your-project
+repo_name: GitHub
+site_author: zibuyu
+copyright: zibuyu
+
+nav:
+    - 信息
+        - index.md
+    -
+theme:
+  name: mkdocs
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+    - search.highlight
+    - content.code.annotate
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Modules: modules.md
+  - Timing: timing.md
+  - Simulation: simulation.md
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+plugins:
+  - search
+markdown_extensions:
+  - pymdownx.superfences
